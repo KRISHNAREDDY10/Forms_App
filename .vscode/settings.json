@@ -1,0 +1,23 @@
+{
+    "git.ignoreLimitWarning": true,
+    "window.density.editorTabHeight": "default",
+    "vscode_vibrancy.enableAutoTheme": true,
+    "vscode_vibrancy.opacity": -1,
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "xprotocol",
+                "enableSsl": "Disabled"
+            },
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "MySQl Local",
+            "database": "MySQL",
+            "username": "root",
+            "password": "Krishna@10",
+            "connectionTimeout": 60
+        }
+    ]
+}
